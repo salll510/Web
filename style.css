@@ -1,0 +1,25 @@
+body{
+  background-color: rgb(216, 216, 216);
+}
+  .nama h5 {
+    font-size: 15px;
+  }
+  .offcanvas-body ul {
+    list-style-type: none;
+  }
+  .all-body-cover {
+    margin-top: 50px;
+  }
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+
+ 
+ 
+
+
+  
